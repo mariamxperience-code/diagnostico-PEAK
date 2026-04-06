@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diagnóstico Gratuito | Método PEAK</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    margin:0;
+    font-family: 'DM Sans', sans-serif;
+    background:#0a0a0a;
+    color:#f0ede8;
+  }
+
+  .container {
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+  }
+
+  .hero {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+    min-height:90vh;
+  }
+
+  h1 {
+    font-family:'Playfair Display', serif;
+    font-size:3rem;
+    line-height:1.1;
+    margin-bottom:20px;
+  }
+
+  .accent { color:#2dd4bf; }
+
+  p {
+    color:#888;
+    font-size:1.05rem;
+    line-height:1.6;
+  }
+
+  .cta {
+    display:inline-block;
+    margin-top:30px;
+    padding:16px 28px;
+    background:#2dd4bf;
+    color:#000;
+    text-decoration:none;
+    font-weight:500;
+    letter-spacing:1px;
+  }
+
+  .box {
+    background:#161616;
+    padding:30px;
+    border:1px solid #222;
+  }
+
+  iframe {
+    width:100%;
+    height:500px;
+    border:none;
+  }
+
+  .section {
+    margin-top:80px;
+  }
+
+  .grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+  }
+
+  .card {
+    background:#161616;
+    padding:20px;
+    border:1px solid #222;
+  }
+
+  @media(max-width:900px){
+    .hero { grid-template-columns:1fr; }
+    .grid { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <h1>
+        Tu centro lleno,<br>
+        pero tú<br>
+        <span class="accent">sin avanzar</span>
+      </h1>
+
+      <p>
+        Descubre exactamente qué está frenando el crecimiento de tu centro.
+        Te hago un diagnóstico gratuito en menos de 3 minutos.
+      </p>
+
+      <a href="#form" class="cta">Quiero mi diagnóstico gratuito</a>
+    </div>
+
+    <div class="box" id="form">
+      <iframe src="https://tally.so/r/EkDvAr"></iframe>
+    </div>
+  </div>
+
+  <!-- PROBLEMAS -->
+  <div class="section">
+    <h2 style="font-family:Playfair Display;">Si te pasa esto, necesitas verlo</h2>
+
+    <div class="grid">
+      <div class="card">
+        <b>Muchos clientes, poco beneficio</b>
+        <p>Trabajas más pero no ganas más.</p>
+      </div>
+
+      <div class="card">
+        <b>Tu equipo depende de ti</b>
+        <p>No puedes desconectar sin que todo falle.</p>
+      </div>
+
+      <div class="card">
+        <b>No tienes sistema</b>
+        <p>Todo depende de tu presencia diaria.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA FINAL -->
+  <div class="section" style="text-align:center;">
+    <h2 style="font-family:Playfair Display;">
+      Si no sabes dónde estás fallando,<br>
+      no puedes crecer
+    </h2>
+
+    <a href="#form" class="cta">Quiero mi diagnóstico ahora</a>
+  </div>
+
+</div>
+
+</body>
+</html>
